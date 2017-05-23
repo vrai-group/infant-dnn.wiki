@@ -8,9 +8,10 @@ Passaggi per la preparazione dell'ambiente di sviluppo:
 * Scrivere il comando "pip install numpy" e successivamente "pip install scipy".
 * Installare le librerie theano, keras e scikit-learn con il comando "pip install".
 
+(Nel caso in cui pip non dovesse funzionare, provare con pip.exe)
 
 Shortcommand per labellare le immagini in GIMP:
 
-* Tenendo premuto CTRL premere X I X per tagliare l'immagine ritagliata, invertire la selezione e prendere il background, ritagliare lo sfondo.
-* SHIFT + B per selezionare il riempimento di colore (di default è nero, quindi è perfetto per questo caso particolare).
+* Tenendo premuto CTRL premere X I X per tagliare l'immagine selezionata, invertire la selezione e prendere il background, ritagliare lo sfondo.
+* SHIFT + B per selezionare il riempimento di colore (di default è nero, quindi è perfetto per questo caso particolare),poi installare lo sfondo.
 * CTRL + E per esportare l'immagine.

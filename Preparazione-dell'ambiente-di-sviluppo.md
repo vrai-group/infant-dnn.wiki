@@ -6,7 +6,7 @@ Passaggi per la preparazione dell'ambiente di sviluppo:
 * Posizionarsi nella cartella "PythonXX/Scripts" (dove XX sta per la versione di Python installata).
 * Copiare al suo interno le librerie scaricate precedentemente.
 * Scrivere il comando "pip install numpy" e successivamente "pip install scipy".
-* Installare le librerie theano, keras e scikit-learn con il comando "pip install".
+* Installare le librerie theano, keras,scikit-image e scikit-learn con il comando "pip install".
 
 (Nel caso in cui pip non dovesse funzionare, provare con pip.exe)
 

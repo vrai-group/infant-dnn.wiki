@@ -13,5 +13,5 @@ Passaggi per la preparazione dell'ambiente di sviluppo:
 Shortcommand per labellare le immagini in GIMP:
 
 * Tenendo premuto CTRL premere X I X per tagliare l'immagine selezionata, invertire la selezione e prendere il background, ritagliare lo sfondo.
-* SHIFT + B per selezionare il riempimento di colore (di default è nero, quindi è perfetto per questo caso particolare),poi installare lo sfondo.
+* SHIFT + B per selezionare il riempimento di colore (di default è nero, quindi è perfetto per questo caso particolare),poi cliccare lo sfondo.
 * CTRL + E per esportare l'immagine.
